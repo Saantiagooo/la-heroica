@@ -1,0 +1,40 @@
+[
+  {
+    "id": "playa-blanca",
+    "titulo": "Playa Blanca",
+    "descripcion": "Una de las playas más famosas de Barú por su arena blanca y aguas cristalinas.",
+    "imagenes": [
+      "img/playa1.jpg",
+      "img/playa1b.jpg",
+      "img/playa1c.jpg"
+    ],
+    "detalle": "Playa Blanca es una de las playas más visitadas de Cartagena. Se caracteriza por su arena blanca, mar tranquilo y oferta de actividades acuáticas.",
+    "link": "https://www.bookaway.com/routes/colombia/cartagena-to-playa-blanca-isla-baru?utm_source=bing&utm_medium=cpc&utm_campaign=568522213&utm_content=1188573831437679&utm_term=Top&matchtype=b&device=c&msclkid=74b9b0efe34a1c11d1d1d961425718fd"
+  },
+  {
+    "id": "bocagrande",
+    "titulo": "Bocagrande",
+    "descripcion": "Zona moderna de playas urbanas con hoteles y restaurantes.",
+    "imagenes": [
+      "img/playa2.jpg",
+      "img/playa2b.jpg",
+      "img/playa2c.jpg"
+    ],
+    "detalle": "Bocagrande es una de las zonas más turísticas de Cartagena, ideal para disfrutar de la playa con fácil acceso a hoteles, centros comerciales y restaurantes.",
+    "link": "https://www.trivago.com.co/es-CO/lm?themeId=600&search=100-477751&sem_keyword=bocagrande%20cartagena&sem_creativeid=76210063807668&sem_matchtype=bp&sem_network=o&sem_device=c&sem_campaignid=367844390&sem_adgroupid=1219358859122987&sem_targetid=kwd-76210281943747:loc-43&cipc=sem&cip=5729002057&msclkid=908b40a63f761689357d29289eda57fc"
+  },
+  {
+    "id": "la-boquilla",
+    "titulo": "La Boquilla",
+    "descripcion": "Playa tranquila ideal para desconectarse del centro turístico.",
+    "imagenes": [
+      "img/playa3.jpg",
+      "img/playa3b.jpg",
+      "img/playa3c.jpg"
+    ],
+    "detalle": "La Boquilla es una playa más local y tranquila, perfecta para quienes buscan un ambiente relajado y experiencias culturales cercanas.",
+    "link": "https://www.viator.com/es-ES/Cartagena-attractions/La-Boquilla/d4498-a12673"
+  }
+]
+
+

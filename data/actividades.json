@@ -1,0 +1,40 @@
+[
+  {
+    "id": "tour-chiva",
+    "titulo": "Tour en chiva rumbera",
+    "descripcion": "Recorre Cartagena de noche con música y animación.",
+    "imagenes": [
+      "img/act1.jpg",
+      "img/act1b.jpg",
+      "img/act1c.jpg"
+    ],
+    "detalle": "La chiva rumbera es una de las actividades más populares en Cartagena. Incluye recorrido nocturno por la ciudad, música, animador y paradas turísticas.",
+    "link": "https://www.viator.com/tours/Cartagena/MEDELLIN-HOTEL-AIRPORT-TRANSFER/d4498-178890P21"
+  },
+  {
+    "id": "snorkel-rosario",
+    "titulo": "Snorkel en Islas del Rosario",
+    "descripcion": "Actividad ideal para conocer los arrecifes de coral.",
+    "imagenes": [
+      "img/act2.jpg",
+      "img/act2b.jpg",
+      "img/act2c.jpg"
+    ],
+    "detalle": "Disfruta una experiencia de snorkel en las Islas del Rosario con guías especializados, equipo incluido y recorridos en lancha.",
+    "link": "https://www.viator.com/es-ES/tours/Cartagena/Boat-Tour-to-the-Rosario-Islands-with-Lunch-Forts-and-Snorkeling/d4498-383344P8"
+  },
+  {
+  "id": "paseo-yate",
+  "titulo": "Paseo en yate por la bahía",
+  "descripcion": "Disfruta un recorrido exclusivo en yate por la bahía de Cartagena.",
+  "imagenes": [
+    "img/act3.jpg",
+    "img/act3b.jpg",
+    "img/act3c.jpg"
+  ],
+  "detalle": "Vive una experiencia de lujo a bordo de un yate por la bahía de Cartagena. Incluye recorrido panorámico, música, vistas al atardecer y tiempo para relajarte en el mar.",
+  "link": "https://www.alternativetravelcartagena.com/tours/paseo-por-la-bahia-de-cartagena/"
+}
+]
+
+

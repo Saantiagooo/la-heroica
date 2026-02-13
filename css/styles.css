@@ -1,0 +1,492 @@
+html{
+  scroll-behavior: smooth;
+}
+
+/* =========================
+   VARIABLES
+========================= */
+
+:root{
+  --primary: #ff6b2c;
+  --secondary: #ffd7c2;
+  --dark: #0f2a44;
+  --text: #333333;
+  --muted: #777777;
+  --bg: #f7f2e8;
+  --white: #ffffff;
+}
+
+/* =========================
+   RESET
+========================= */
+
+*{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* =========================
+   BASE
+========================= */
+
+body{
+  font-family: 'Poppins', sans-serif;
+  background: var(--bg);
+  color: var(--text);
+  line-height: 1.6;
+}
+
+img{
+  max-width: 100%;
+  display: block;
+}
+
+a{
+  text-decoration: none;
+  color: inherit;
+}
+
+/* =========================
+   CONTAINER
+========================= */
+
+.container{
+  max-width: 1100px;
+  margin: auto;
+  padding: 0 20px;
+}
+
+/* =========================
+   HEADER
+========================= */
+
+.header{
+  background: var(--white);
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  box-shadow: 0 4px 15px rgba(0,0,0,.05);
+}
+
+.nav{
+  height: 70px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.logo img{
+  height: 100px;
+  object-fit: contain;
+}
+
+/* =========================
+   MENU
+========================= */
+
+.menu{
+  display: flex;
+  align-items: center;
+  gap: 22px;
+}
+
+.menu a{
+  font-size: 14px;
+  font-weight: 500;
+  color: var(--dark);
+  transition: color .2s ease;
+}
+
+.menu a:hover{
+  color: var(--primary);
+}
+
+.menu .btn{
+  background: var(--primary);
+  color: var(--white);
+  padding: 8px 14px;
+  border-radius: 20px;
+  font-size: 13px;
+}
+
+/* =========================
+   HERO
+========================= */
+
+.hero{
+  height: 420px;
+  background: linear-gradient(rgba(0,0,0,.45), rgba(0,0,0,.45)),
+              url("../img/hero.png") center / cover no-repeat;
+  display: flex;
+  align-items: center;
+}
+
+.hero-content{
+  color: var(--white);
+  max-width: 520px;
+}
+
+.hero-content h1{
+  font-size: 40px;
+  line-height: 1.1;
+  margin-bottom: 12px;
+}
+
+.hero-content p{
+  font-size: 15px;
+  margin-bottom: 18px;
+}
+
+/* =========================
+   BUTTONS
+========================= */
+
+.btn-primary{
+  display: inline-block;
+  background: var(--primary);
+  color: var(--white);
+  padding: 10px 18px;
+  border-radius: 22px;
+  font-size: 14px;
+  transition: transform .2s ease, box-shadow .2s ease;
+}
+
+.btn-primary:hover{
+  transform: translateY(-2px);
+  box-shadow: 0 10px 18px rgba(0,0,0,.15);
+}
+
+/* =========================
+   SECTIONS
+========================= */
+
+section{
+  scroll-margin-top: 80px;
+}
+
+.section-alt{
+  background: #fdfaf4;
+}
+
+.section h2{
+  text-align: center;
+  color: var(--dark);
+  margin-bottom: 8px;
+  font-size: 28px;
+}
+
+.section-desc{
+  text-align: center;
+  font-size: 14px;
+  color: var(--muted);
+  margin-bottom: 40px;
+}
+
+/* =========================
+   GRID CARDS
+========================= */
+
+.cards-grid{
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 22px;
+}
+
+/* =========================
+   CARD
+========================= */
+
+.card{
+  display: flex;
+  flex-direction: column;
+}
+
+.card:hover{
+  transform: translateY(-4px);
+  box-shadow: 0 14px 28px rgba(0,0,0,.12);
+}
+
+.card img{
+  width: 100%;
+  height: 180px;
+  object-fit: cover;
+  border-radius: 12px 12px 0 0;
+}
+
+
+.card-body{
+  padding: 18px;
+}
+
+.card-body{
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+}
+
+.card-body p{
+  font-size: 13px;
+  color: var(--muted);
+  margin-bottom: 12px;
+}
+
+.card-btn{
+  margin-top: auto;
+}
+/* =========================
+   CATEGORIES
+========================= */
+.categories{
+  margin-top: -50px;
+  padding: 20px 0 40px;
+}
+.categories .container{
+  position: relative;
+  z-index: 2;
+}
+
+.cat-grid{
+  display: grid;
+  grid-template-columns: repeat(auto-fit,minmax(150px,1fr));
+  gap: 18px;
+}
+
+.cat{
+  background: var(--white);
+  padding: 18px 12px;
+  border-radius: 18px;
+  text-align: center;
+  font-weight: 500;
+  color: var(--dark);
+  box-shadow: 0 10px 22px rgba(0,0,0,.12);
+  cursor: pointer;
+  transition: transform .2s ease, box-shadow .2s ease;
+}
+
+.cat:hover{
+  transform: translateY(-4px);
+  box-shadow: 0 14px 28px rgba(0,0,0,.18);
+}
+
+/* =========================
+   FOOTER
+========================= */
+
+.footer{
+  background: var(--dark);
+  color: var(--white);
+  padding: 60px 0;
+}
+
+.footer-grid{
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 30px;
+}
+
+.footer h4{
+  margin-bottom: 12px;
+  font-weight: 600;
+}
+
+.footer p{
+  font-size: 13px;
+  color: #dcdcdc;
+}
+
+.footer ul{
+  list-style: none;
+}
+
+.footer ul li{
+  margin-bottom: 8px;
+}
+
+.footer a{
+  font-size: 13px;
+  color: #dcdcdc;
+  transition: color .2s ease;
+}
+
+.footer a:hover{
+  color: var(--primary);
+}
+
+/* =========================
+   RESPONSIVE
+========================= */
+
+@media (max-width: 768px){
+
+  .menu{
+    display: none;
+  }
+
+  .hero{
+    height: 360px;
+  }
+
+  .hero-content h1{
+    font-size: 32px;
+  }
+
+}
+/* =========================
+   SECTION BASE (detalle)
+========================= */
+
+.section{
+  padding: 70px 0;
+}
+
+/* =========================
+   GALERIA DETALLE
+========================= */
+
+.galeria{
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+  gap: 14px;
+  margin: 22px 0;
+}
+
+.galeria-img{
+  width: 100%;
+  height: 150px;
+  object-fit: cover;
+  border-radius: 12px;
+  box-shadow: 0 6px 14px rgba(0,0,0,.12);
+  transition: transform .2s ease, box-shadow .2s ease;
+}
+
+.galeria-img:hover{
+  transform: scale(1.04);
+  box-shadow: 0 12px 22px rgba(0,0,0,.18);
+}
+/* =========================
+   DETALLE (planes / hoteles / playas / actividades)
+========================= */
+
+#planDetalle,
+#hotelDetalle,
+#playaDetalle,
+#actividadDetalle{
+  max-width: 820px;
+  margin: auto;
+}
+
+#planDetalle h2,
+#hotelDetalle h2,
+#playaDetalle h2,
+#actividadDetalle h2{
+  font-size: 30px;
+  color: var(--dark);
+  margin-bottom: 10px;
+}
+
+#planDetalle p,
+#hotelDetalle p,
+#playaDetalle p,
+#actividadDetalle p{
+  font-size: 15px;
+  line-height: 1.75;
+  color: #444;
+  margin-bottom: 18px;
+}
+
+/* =========================
+   BOTONES DETALLE
+========================= */
+
+#planDetalle .card-btn,
+#hotelDetalle .card-btn,
+#playaDetalle .card-btn,
+#actividadDetalle .card-btn{
+  display: inline-block;
+  background: var(--primary);
+  color: var(--white);
+  padding: 10px 18px;
+  border-radius: 22px;
+  font-size: 14px;
+  margin-right: 10px;
+  transition: transform .2s ease, box-shadow .2s ease;
+}
+
+#planDetalle .card-btn:hover,
+#hotelDetalle .card-btn:hover,
+#playaDetalle .card-btn:hover,
+#actividadDetalle .card-btn:hover{
+  transform: translateY(-2px);
+  box-shadow: 0 10px 18px rgba(0,0,0,.18);
+}
+/* =========================
+   BOTÓN VER MÁS
+========================= */
+
+.card-btn{
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+
+  background: linear-gradient(135deg, #ff6b2c, #ff8a55);
+  color: #ffffff;
+
+  padding: 10px 18px;
+  border-radius: 999px;
+
+  font-size: 13px;
+  font-weight: 600;
+  letter-spacing: .2px;
+
+  transition: all .25s ease;
+  box-shadow: 0 6px 16px rgba(255,107,44,.35);
+}
+
+.card-btn:hover{
+  transform: translateY(-2px) scale(1.02);
+  box-shadow: 0 10px 24px rgba(255,107,44,.45);
+  background: linear-gradient(135deg, #ff8a55, #ff6b2c);
+}
+
+.card-btn:active{
+  transform: scale(.97);
+}
+/* =========================
+   MISIÓN Y VISIÓN
+========================= */
+
+.mision-vision-grid{
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 24px;
+  margin-top: 30px;
+}
+
+.mv-card{
+  background: var(--white);
+  padding: 28px 26px;
+  border-radius: 18px;
+  box-shadow: 0 12px 26px rgba(0,0,0,.08);
+  transition: transform .25s ease, box-shadow .25s ease;
+}
+
+.mv-card:hover{
+  transform: translateY(-4px);
+  box-shadow: 0 18px 36px rgba(0,0,0,.12);
+}
+
+.mv-card h3{
+  color: var(--dark);
+  font-size: 20px;
+  margin-bottom: 12px;
+}
+
+.mv-card p{
+  font-size: 14px;
+  color: var(--muted);
+  line-height: 1.8;
+  text-align: justify;
+}
+

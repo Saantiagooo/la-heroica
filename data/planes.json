@@ -1,0 +1,39 @@
+[
+  {
+    "id": "ciudad-amurallada",
+    "titulo": "Ciudad amurallada",
+    "descripcion": "Recorre el centro histórico y disfruta su arquitectura colonial.",
+    "imagenes": [
+      "img/plan1.jpg",
+      "img/plan1b.jpg",
+      "img/plan1c.jpg"
+    ],
+    "detalle": "La ciudad amurallada de Cartagena es uno de los principales atractivos turísticos por su arquitectura colonial, murallas históricas, plazas y restaurantes.",
+    "link": "https://www.getyourguide.es/cartagena-l362/"
+  },
+  {
+    "id": "islas-rosario",
+    "titulo": "Islas del Rosario",
+    "descripcion": "Playas cristalinas y paisajes naturales únicos.",
+    "imagenes": [
+      "img/plan2.jpg",
+      "img/plan2b.jpg",
+      "img/plan2c.jpg"
+    ],
+    "detalle": "Las Islas del Rosario son un conjunto de islas conocidas por sus aguas transparentes, arrecifes de coral y actividades acuáticas.",
+    "link": "https://www.viator.com/es-ES/Cartagena-attractions/Rosario-Islands/d4498-a6191?m=27910&supag=1227056043240930&supca=676547518&supsc=dat-2328490750490370&supai=76691135803894&supdv=c&supnt=nt:o&suplp=148382&supli=&supti=dat-2328490750490370&tsem=true&supci=dat-2328490750490370&supkw=islas%20del%20rosario%20cartagena&&msclkid=5121216e95a21b3fdad948e0064feb43&gclid=5121216e95a21b3fdad948e0064feb43&gclsrc=3p.ds&gad_source=7&gad_campaignid=22443237729"
+ },
+  {
+    "id": "castillo-san-felipe",
+    "titulo": "Castillo de San Felipe",
+    "descripcion": "Uno de los lugares históricos más importantes de Cartagena.",
+    "imagenes": [
+      "img/plan3.jpg",
+      "img/plan3b.jpg",
+      "img/plan3c.jpg"
+    ],
+    "detalle": "El Castillo de San Felipe de Barajas es una fortaleza histórica que ofrece recorridos culturales y vistas panorámicas de la ciudad.",
+    "link": "https://www.viator.com/es-ES/tours/Cartagena/Walled-City-San-Felipe-Castle-Cartagena-5H/d4498-59388P46"
+  }
+]
+

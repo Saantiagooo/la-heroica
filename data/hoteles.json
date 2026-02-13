@@ -1,0 +1,40 @@
+[
+  {
+    "id": "hotel-caribe",
+    "titulo": "Hotel Caribe",
+    "descripcion": "Hotel tradicional cerca de la playa con amplias zonas verdes.",
+    "imagenes": [
+      "img/hotel1.jpg",
+      "img/hotel1b.jpg",
+      "img/hotel1c.jpg"
+    ],
+    "detalle": "El Hotel Caribe es uno de los hoteles más tradicionales de Cartagena, ubicado cerca de la playa y con amplias zonas verdes ideales para el descanso.",
+    "link": "https://caribe-by-faranda.hotels-cartagenacolombia.com/es/"
+  },
+  {
+    "id": "charleston-santa-teresa",
+    "titulo": "Hotel Charleston Santa Teresa",
+    "descripcion": "Hotel de lujo ubicado en el centro histórico.",
+    "imagenes": [
+      "img/hotel2.jpg",
+      "img/hotel2b.jpg",
+      "img/hotel2c.jpg"
+    ],
+    "detalle": "El Hotel Charleston Santa Teresa se encuentra en una antigua casa colonial en el centro histórico, ofreciendo una experiencia de lujo y confort.",
+    "link": "https://www.guestreservations.com/es/charleston-santa-teresa-cartagena/booking?utm_source=microsoft&utm_medium=cpc&utm_campaign=555186213&msclkid=9493f04bb0d91ca3257399c52fe95ee0"
+  },
+  {
+    "id": "hotel-las-americas",
+    "titulo": "Hotel Las Américas",
+    "descripcion": "Resort frente al mar ideal para vacaciones familiares.",
+    "imagenes": [
+      "img/hotel3.jpg",
+      "img/hotel3b.jpg",
+      "img/hotel3c.jpg"
+    ],
+    "detalle": "El Hotel Las Américas es un resort frente al mar, ideal para familias y eventos, con múltiples piscinas y servicios.",
+    "link": "https://www.booking.com/hotel/co/las-americas.es.html"
+  }
+]
+
+
