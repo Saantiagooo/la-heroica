@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Detalle de la playa</title>
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+<header class="header">
+  <div class="logo">
+  <a href="index.html">
+    <img src="./img/logo.png" alt="La Heroica">
+  </a>
+</div>
+
+
+</header>
+
+<section class="section">
+  <div class="container" id="playaDetalle"></div>
+</section>
+
+<script>
+const params = new URLSearchParams(window.location.search);
+const id = params.get('id');
+
+fetch('data/playas.json')
+  .then(res => res.json())
+  .then(data => {
+
+    const playa = data.find(p => p.id === id);
+    const cont = document.getElementById('playaDetalle');
+
+    if(!playa){
+      cont.innerHTML = '<p>Playa no encontrada</p>';
+      return;
+    }
+
+    const galeria = playa.imagenes.map(img =>
+      `<img src="${img}" class="galeria-img">`
+    ).join('');
+
+    cont.innerHTML = `
+      <h2>${playa.titulo}</h2>
+
+      <div class="galeria">
+        ${galeria}
+      </div>
+
+      <p class="detalle-texto">${playa.detalle}</p>
+
+      <a href="${playa.link}" target="_blank" class="card-btn">
+        Ver playa en sitio oficial
+      </a>
+
+      <br><br>
+
+      <a href="index.html#playas" class="card-btn">Volver</a>
+    `;
+  });
+</script>
+
+</body>
+</html>
+

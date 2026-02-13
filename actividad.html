@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Detalle de actividad</title>
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+<header class="header">
+  <div class="logo">
+  <a href="index.html">
+    <img src="img/logo.png" alt="La Heroica">
+  </a>
+</div>
+
+</header>
+
+<section class="section">
+  <div class="container" id="actividadDetalle"></div>
+</section>
+
+<script>
+const params = new URLSearchParams(window.location.search);
+const id = params.get('id');
+
+fetch('data/actividades.json')
+  .then(res => res.json())
+  .then(data => {
+
+    const actividad = data.find(a => a.id === id);
+    const cont = document.getElementById('actividadDetalle');
+
+    if(!actividad){
+      cont.innerHTML = '<p>Actividad no encontrada</p>';
+      return;
+    }
+
+    const galeria = actividad.imagenes.map(img =>
+      `<img src="${img}" class="galeria-img">`
+    ).join('');
+
+    cont.innerHTML = `
+      <h2>${actividad.titulo}</h2>
+
+      <div class="galeria">
+        ${galeria}
+      </div>
+
+      <p class="detalle-texto">${actividad.detalle}</p>
+
+      <a href="${actividad.link}" target="_blank" class="card-btn">
+        Ver actividad en sitio oficial
+      </a>
+
+      <br><br>
+
+      <a href="index.html#actividades" class="card-btn">Volver</a>
+    `;
+  });
+</script>
+
+</body>
+</html>
+

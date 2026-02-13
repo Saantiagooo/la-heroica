@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Detalle del hotel - La Heroica</title>
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+<header class="header">
+  <div class="logo">
+  <a href="index.html">
+    <img src="./img/logo.png" alt="La Heroica">
+  </a>
+</div>
+
+
+</header>
+
+<section class="section">
+  <div class="container" id="hotelDetalle"></div>
+</section>
+
+<script>
+const params = new URLSearchParams(window.location.search);
+const id = params.get('id');
+
+fetch('data/hoteles.json')
+  .then(res => res.json())
+  .then(data => {
+
+    const hotel = data.find(h => h.id === id);
+    const cont = document.getElementById('hotelDetalle');
+
+    if(!hotel){
+      cont.innerHTML = '<p>Hotel no encontrado</p>';
+      return;
+    }
+
+    const galeria = hotel.imagenes.map(img =>
+      `<img src="${img}" class="galeria-img">`
+    ).join('');
+
+    cont.innerHTML = `
+      <h2>${hotel.titulo}</h2>
+
+      <div class="galeria">
+        ${galeria}
+      </div>
+
+      <p class="detalle-texto">${hotel.detalle}</p>
+
+      <a href="${hotel.link}" target="_blank" class="card-btn">
+        Ver hotel en sitio oficial
+      </a>
+
+      <br><br>
+
+      <a href="index.html#hoteles" class="card-btn">
+        Volver
+      </a>
+    `;
+  });
+</script>
+
